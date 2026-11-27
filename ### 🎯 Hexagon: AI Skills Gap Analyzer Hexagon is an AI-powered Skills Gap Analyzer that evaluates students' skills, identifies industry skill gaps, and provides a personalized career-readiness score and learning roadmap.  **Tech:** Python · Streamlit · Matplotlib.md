@@ -19,6 +19,3 @@ Python, Streamlit, Matplotlib
 pip install streamlit matplotlib
 streamlit run app.py
 ```
-
-## 📸 Screenshots
-_Add screenshots here_
